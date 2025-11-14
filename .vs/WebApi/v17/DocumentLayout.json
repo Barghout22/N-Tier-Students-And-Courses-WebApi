@@ -1,0 +1,325 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\ITI Materials\\completed assignments\\webapi\\New folder\\WebApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BFA896E1-4630-4E27-B395-E55B861F9653}|WebApi.PL\\WebApi.PL.csproj|d:\\iti materials\\completed assignments\\webapi\\new folder\\webapi\\webapi.pl\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFA896E1-4630-4E27-B395-E55B861F9653}|WebApi.PL\\WebApi.PL.csproj|solutionrelative:webapi.pl\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFA896E1-4630-4E27-B395-E55B861F9653}|WebApi.PL\\WebApi.PL.csproj|d:\\iti materials\\completed assignments\\webapi\\new folder\\webapi\\webapi.pl\\controllers\\coursecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFA896E1-4630-4E27-B395-E55B861F9653}|WebApi.PL\\WebApi.PL.csproj|solutionrelative:webapi.pl\\controllers\\coursecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFA896E1-4630-4E27-B395-E55B861F9653}|WebApi.PL\\WebApi.PL.csproj|d:\\iti materials\\completed assignments\\webapi\\new folder\\webapi\\webapi.pl\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFA896E1-4630-4E27-B395-E55B861F9653}|WebApi.PL\\WebApi.PL.csproj|solutionrelative:webapi.pl\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFA896E1-4630-4E27-B395-E55B861F9653}|WebApi.PL\\WebApi.PL.csproj|d:\\iti materials\\completed assignments\\webapi\\new folder\\webapi\\webapi.pl\\middleware\\exceptionhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFA896E1-4630-4E27-B395-E55B861F9653}|WebApi.PL\\WebApi.PL.csproj|solutionrelative:webapi.pl\\middleware\\exceptionhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFA896E1-4630-4E27-B395-E55B861F9653}|WebApi.PL\\WebApi.PL.csproj|d:\\iti materials\\completed assignments\\webapi\\new folder\\webapi\\webapi.pl\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFA896E1-4630-4E27-B395-E55B861F9653}|WebApi.PL\\WebApi.PL.csproj|solutionrelative:webapi.pl\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D57CC968-6E5F-4468-8412-2D214EC9F2F8}|WebApi.BLL\\WebApi.BLL.csproj|d:\\iti materials\\completed assignments\\webapi\\new folder\\webapi\\webapi.bll\\jwthandler\\jwthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D57CC968-6E5F-4468-8412-2D214EC9F2F8}|WebApi.BLL\\WebApi.BLL.csproj|solutionrelative:webapi.bll\\jwthandler\\jwthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D57CC968-6E5F-4468-8412-2D214EC9F2F8}|WebApi.BLL\\WebApi.BLL.csproj|d:\\iti materials\\completed assignments\\webapi\\new folder\\webapi\\webapi.bll\\common\\modularbussinesslogiclayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D57CC968-6E5F-4468-8412-2D214EC9F2F8}|WebApi.BLL\\WebApi.BLL.csproj|solutionrelative:webapi.bll\\common\\modularbussinesslogiclayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFA896E1-4630-4E27-B395-E55B861F9653}|WebApi.PL\\WebApi.PL.csproj|d:\\iti materials\\completed assignments\\webapi\\new folder\\webapi\\webapi.pl\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{BFA896E1-4630-4E27-B395-E55B861F9653}|WebApi.PL\\WebApi.PL.csproj|solutionrelative:webapi.pl\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{382944D6-D486-474B-93D4-7B7BC5F97768}|WebApi.DAL\\WebApi.DAL.csproj|d:\\iti materials\\completed assignments\\webapi\\new folder\\webapi\\webapi.dal\\migrations\\20251113210301_makecourseoptionalinstudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{382944D6-D486-474B-93D4-7B7BC5F97768}|WebApi.DAL\\WebApi.DAL.csproj|solutionrelative:webapi.dal\\migrations\\20251113210301_makecourseoptionalinstudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D57CC968-6E5F-4468-8412-2D214EC9F2F8}|WebApi.BLL\\WebApi.BLL.csproj|d:\\iti materials\\completed assignments\\webapi\\new folder\\webapi\\webapi.bll\\service\\implementation\\studentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D57CC968-6E5F-4468-8412-2D214EC9F2F8}|WebApi.BLL\\WebApi.BLL.csproj|solutionrelative:webapi.bll\\service\\implementation\\studentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{382944D6-D486-474B-93D4-7B7BC5F97768}|WebApi.DAL\\WebApi.DAL.csproj|d:\\iti materials\\completed assignments\\webapi\\new folder\\webapi\\webapi.dal\\repos\\implementation\\studentrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{382944D6-D486-474B-93D4-7B7BC5F97768}|WebApi.DAL\\WebApi.DAL.csproj|solutionrelative:webapi.dal\\repos\\implementation\\studentrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{382944D6-D486-474B-93D4-7B7BC5F97768}|WebApi.DAL\\WebApi.DAL.csproj|d:\\iti materials\\completed assignments\\webapi\\new folder\\webapi\\webapi.dal\\enitites\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{382944D6-D486-474B-93D4-7B7BC5F97768}|WebApi.DAL\\WebApi.DAL.csproj|solutionrelative:webapi.dal\\enitites\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{382944D6-D486-474B-93D4-7B7BC5F97768}|WebApi.DAL\\WebApi.DAL.csproj|d:\\iti materials\\completed assignments\\webapi\\new folder\\webapi\\webapi.dal\\enitites\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{382944D6-D486-474B-93D4-7B7BC5F97768}|WebApi.DAL\\WebApi.DAL.csproj|solutionrelative:webapi.dal\\enitites\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{382944D6-D486-474B-93D4-7B7BC5F97768}|WebApi.DAL\\WebApi.DAL.csproj|d:\\iti materials\\completed assignments\\webapi\\new folder\\webapi\\webapi.dal\\database\\studentcoursecrudcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{382944D6-D486-474B-93D4-7B7BC5F97768}|WebApi.DAL\\WebApi.DAL.csproj|solutionrelative:webapi.dal\\database\\studentcoursecrudcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{382944D6-D486-474B-93D4-7B7BC5F97768}|WebApi.DAL\\WebApi.DAL.csproj|d:\\iti materials\\completed assignments\\webapi\\new folder\\webapi\\webapi.dal\\repos\\implementation\\courserepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{382944D6-D486-474B-93D4-7B7BC5F97768}|WebApi.DAL\\WebApi.DAL.csproj|solutionrelative:webapi.dal\\repos\\implementation\\courserepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{382944D6-D486-474B-93D4-7B7BC5F97768}|WebApi.DAL\\WebApi.DAL.csproj|d:\\iti materials\\completed assignments\\webapi\\new folder\\webapi\\webapi.dal\\global\\global.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{382944D6-D486-474B-93D4-7B7BC5F97768}|WebApi.DAL\\WebApi.DAL.csproj|solutionrelative:webapi.dal\\global\\global.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D57CC968-6E5F-4468-8412-2D214EC9F2F8}|WebApi.BLL\\WebApi.BLL.csproj|d:\\iti materials\\completed assignments\\webapi\\new folder\\webapi\\webapi.bll\\global\\global.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D57CC968-6E5F-4468-8412-2D214EC9F2F8}|WebApi.BLL\\WebApi.BLL.csproj|solutionrelative:webapi.bll\\global\\global.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D57CC968-6E5F-4468-8412-2D214EC9F2F8}|WebApi.BLL\\WebApi.BLL.csproj|d:\\iti materials\\completed assignments\\webapi\\new folder\\webapi\\webapi.bll\\service\\abstraction\\istudentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D57CC968-6E5F-4468-8412-2D214EC9F2F8}|WebApi.BLL\\WebApi.BLL.csproj|solutionrelative:webapi.bll\\service\\abstraction\\istudentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D57CC968-6E5F-4468-8412-2D214EC9F2F8}|WebApi.BLL\\WebApi.BLL.csproj|d:\\iti materials\\completed assignments\\webapi\\new folder\\webapi\\webapi.bll\\service\\abstraction\\icourseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D57CC968-6E5F-4468-8412-2D214EC9F2F8}|WebApi.BLL\\WebApi.BLL.csproj|solutionrelative:webapi.bll\\service\\abstraction\\icourseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\ITI Materials\\completed assignments\\webapi\\New folder\\WebApi\\WebApi.PL\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "WebApi.PL\\Controllers\\AuthController.cs",
+              "ToolTip": "D:\\ITI Materials\\completed assignments\\webapi\\New folder\\WebApi\\WebApi.PL\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "WebApi.PL\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABQAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T13:27:05.418Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ModularBussinessLogicLayer.cs",
+              "DocumentMoniker": "D:\\ITI Materials\\completed assignments\\webapi\\New folder\\WebApi\\WebApi.BLL\\Common\\ModularBussinessLogicLayer.cs",
+              "RelativeDocumentMoniker": "WebApi.BLL\\Common\\ModularBussinessLogicLayer.cs",
+              "ToolTip": "D:\\ITI Materials\\completed assignments\\webapi\\New folder\\WebApi\\WebApi.BLL\\Common\\ModularBussinessLogicLayer.cs",
+              "RelativeToolTip": "WebApi.BLL\\Common\\ModularBussinessLogicLayer.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAgwAoAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T13:20:05.148Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "JwtHandler.cs",
+              "DocumentMoniker": "D:\\ITI Materials\\completed assignments\\webapi\\New folder\\WebApi\\WebApi.BLL\\JwtHandler\\JwtHandler.cs",
+              "RelativeDocumentMoniker": "WebApi.BLL\\JwtHandler\\JwtHandler.cs",
+              "ToolTip": "D:\\ITI Materials\\completed assignments\\webapi\\New folder\\WebApi\\WebApi.BLL\\JwtHandler\\JwtHandler.cs",
+              "RelativeToolTip": "WebApi.BLL\\JwtHandler\\JwtHandler.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAqwA8AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T12:42:57.742Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ExceptionHandler.cs",
+              "DocumentMoniker": "D:\\ITI Materials\\completed assignments\\webapi\\New folder\\WebApi\\WebApi.PL\\Middleware\\ExceptionHandler.cs",
+              "RelativeDocumentMoniker": "WebApi.PL\\Middleware\\ExceptionHandler.cs",
+              "ToolTip": "D:\\ITI Materials\\completed assignments\\webapi\\New folder\\WebApi\\WebApi.PL\\Middleware\\ExceptionHandler.cs",
+              "RelativeToolTip": "WebApi.PL\\Middleware\\ExceptionHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAkAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T12:30:05.771Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "20251113210301_makecourseoptionalinstudent.cs",
+              "DocumentMoniker": "D:\\ITI Materials\\completed assignments\\webapi\\New folder\\WebApi\\WebApi.DAL\\Migrations\\20251113210301_makecourseoptionalinstudent.cs",
+              "RelativeDocumentMoniker": "WebApi.DAL\\Migrations\\20251113210301_makecourseoptionalinstudent.cs",
+              "ToolTip": "D:\\ITI Materials\\completed assignments\\webapi\\New folder\\WebApi\\WebApi.DAL\\Migrations\\20251113210301_makecourseoptionalinstudent.cs",
+              "RelativeToolTip": "WebApi.DAL\\Migrations\\20251113210301_makecourseoptionalinstudent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T21:03:01.532Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "StudentService.cs",
+              "DocumentMoniker": "D:\\ITI Materials\\completed assignments\\webapi\\New folder\\WebApi\\WebApi.BLL\\Service\\Implementation\\StudentService.cs",
+              "RelativeDocumentMoniker": "WebApi.BLL\\Service\\Implementation\\StudentService.cs",
+              "ToolTip": "D:\\ITI Materials\\completed assignments\\webapi\\New folder\\WebApi\\WebApi.BLL\\Service\\Implementation\\StudentService.cs",
+              "RelativeToolTip": "WebApi.BLL\\Service\\Implementation\\StudentService.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAgwFoAAABtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T21:02:39.95Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "StudentRepo.cs",
+              "DocumentMoniker": "D:\\ITI Materials\\completed assignments\\webapi\\New folder\\WebApi\\WebApi.DAL\\Repos\\Implementation\\StudentRepo.cs",
+              "RelativeDocumentMoniker": "WebApi.DAL\\Repos\\Implementation\\StudentRepo.cs",
+              "ToolTip": "D:\\ITI Materials\\completed assignments\\webapi\\New folder\\WebApi\\WebApi.DAL\\Repos\\Implementation\\StudentRepo.cs",
+              "RelativeToolTip": "WebApi.DAL\\Repos\\Implementation\\StudentRepo.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAowCUAAABtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T21:02:13.06Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Course.cs",
+              "DocumentMoniker": "D:\\ITI Materials\\completed assignments\\webapi\\New folder\\WebApi\\WebApi.DAL\\Enitites\\Course.cs",
+              "RelativeDocumentMoniker": "WebApi.DAL\\Enitites\\Course.cs",
+              "ToolTip": "D:\\ITI Materials\\completed assignments\\webapi\\New folder\\WebApi\\WebApi.DAL\\Enitites\\Course.cs",
+              "RelativeToolTip": "WebApi.DAL\\Enitites\\Course.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA1wAYAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T20:43:30.06Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Student.cs",
+              "DocumentMoniker": "D:\\ITI Materials\\completed assignments\\webapi\\New folder\\WebApi\\WebApi.DAL\\Enitites\\Student.cs",
+              "RelativeDocumentMoniker": "WebApi.DAL\\Enitites\\Student.cs",
+              "ToolTip": "D:\\ITI Materials\\completed assignments\\webapi\\New folder\\WebApi\\WebApi.DAL\\Enitites\\Student.cs",
+              "RelativeToolTip": "WebApi.DAL\\Enitites\\Student.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAowBYAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T20:37:11.967Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\ITI Materials\\completed assignments\\webapi\\New folder\\WebApi\\WebApi.PL\\appsettings.json",
+              "RelativeDocumentMoniker": "WebApi.PL\\appsettings.json",
+              "ToolTip": "D:\\ITI Materials\\completed assignments\\webapi\\New folder\\WebApi\\WebApi.PL\\appsettings.json",
+              "RelativeToolTip": "WebApi.PL\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-13T20:13:00.327Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\ITI Materials\\completed assignments\\webapi\\New folder\\WebApi\\WebApi.PL\\Program.cs",
+              "RelativeDocumentMoniker": "WebApi.PL\\Program.cs",
+              "ToolTip": "D:\\ITI Materials\\completed assignments\\webapi\\New folder\\WebApi\\WebApi.PL\\Program.cs",
+              "RelativeToolTip": "WebApi.PL\\Program.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAUwEAAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T13:27:05.924Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CourseController.cs",
+              "DocumentMoniker": "D:\\ITI Materials\\completed assignments\\webapi\\New folder\\WebApi\\WebApi.PL\\Controllers\\CourseController.cs",
+              "RelativeDocumentMoniker": "WebApi.PL\\Controllers\\CourseController.cs",
+              "ToolTip": "D:\\ITI Materials\\completed assignments\\webapi\\New folder\\WebApi\\WebApi.PL\\Controllers\\CourseController.cs",
+              "RelativeToolTip": "WebApi.PL\\Controllers\\CourseController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T12:54:16.312Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "D:\\ITI Materials\\completed assignments\\webapi\\New folder\\WebApi\\WebApi.PL\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "WebApi.PL\\Controllers\\StudentController.cs",
+              "ToolTip": "D:\\ITI Materials\\completed assignments\\webapi\\New folder\\WebApi\\WebApi.PL\\Controllers\\StudentController.cs",
+              "RelativeToolTip": "WebApi.PL\\Controllers\\StudentController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T12:54:05.239Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Global.cs",
+              "DocumentMoniker": "D:\\ITI Materials\\completed assignments\\webapi\\New folder\\WebApi\\WebApi.BLL\\Global\\Global.cs",
+              "RelativeDocumentMoniker": "WebApi.BLL\\Global\\Global.cs",
+              "ToolTip": "D:\\ITI Materials\\completed assignments\\webapi\\New folder\\WebApi\\WebApi.BLL\\Global\\Global.cs",
+              "RelativeToolTip": "WebApi.BLL\\Global\\Global.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAxwAQAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T11:58:42.286Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ICourseService.cs",
+              "DocumentMoniker": "D:\\ITI Materials\\completed assignments\\webapi\\New folder\\WebApi\\WebApi.BLL\\Service\\Abstraction\\ICourseService.cs",
+              "RelativeDocumentMoniker": "WebApi.BLL\\Service\\Abstraction\\ICourseService.cs",
+              "ToolTip": "D:\\ITI Materials\\completed assignments\\webapi\\New folder\\WebApi\\WebApi.BLL\\Service\\Abstraction\\ICourseService.cs",
+              "RelativeToolTip": "WebApi.BLL\\Service\\Abstraction\\ICourseService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T11:53:42.036Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "IStudentService.cs",
+              "DocumentMoniker": "D:\\ITI Materials\\completed assignments\\webapi\\New folder\\WebApi\\WebApi.BLL\\Service\\Abstraction\\IStudentService.cs",
+              "RelativeDocumentMoniker": "WebApi.BLL\\Service\\Abstraction\\IStudentService.cs",
+              "ToolTip": "D:\\ITI Materials\\completed assignments\\webapi\\New folder\\WebApi\\WebApi.BLL\\Service\\Abstraction\\IStudentService.cs",
+              "RelativeToolTip": "WebApi.BLL\\Service\\Abstraction\\IStudentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T11:53:15.3Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CourseRepo.cs",
+              "DocumentMoniker": "D:\\ITI Materials\\completed assignments\\webapi\\New folder\\WebApi\\WebApi.DAL\\Repos\\Implementation\\CourseRepo.cs",
+              "RelativeDocumentMoniker": "WebApi.DAL\\Repos\\Implementation\\CourseRepo.cs",
+              "ToolTip": "D:\\ITI Materials\\completed assignments\\webapi\\New folder\\WebApi\\WebApi.DAL\\Repos\\Implementation\\CourseRepo.cs",
+              "RelativeToolTip": "WebApi.DAL\\Repos\\Implementation\\CourseRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAMwA4AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T11:34:04.312Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "StudentCourseCrudContext.cs",
+              "DocumentMoniker": "D:\\ITI Materials\\completed assignments\\webapi\\New folder\\WebApi\\WebApi.DAL\\Database\\StudentCourseCrudContext.cs",
+              "RelativeDocumentMoniker": "WebApi.DAL\\Database\\StudentCourseCrudContext.cs",
+              "ToolTip": "D:\\ITI Materials\\completed assignments\\webapi\\New folder\\WebApi\\WebApi.DAL\\Database\\StudentCourseCrudContext.cs",
+              "RelativeToolTip": "WebApi.DAL\\Database\\StudentCourseCrudContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T11:33:00.318Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Global.cs",
+              "DocumentMoniker": "D:\\ITI Materials\\completed assignments\\webapi\\New folder\\WebApi\\WebApi.DAL\\Global\\Global.cs",
+              "RelativeDocumentMoniker": "WebApi.DAL\\Global\\Global.cs",
+              "ToolTip": "D:\\ITI Materials\\completed assignments\\webapi\\New folder\\WebApi\\WebApi.DAL\\Global\\Global.cs",
+              "RelativeToolTip": "WebApi.DAL\\Global\\Global.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T11:31:40.907Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
